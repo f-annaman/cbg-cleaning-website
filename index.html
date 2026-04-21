@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cleaning Boys &amp; Girls (CBG) — Professional Cleaning Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="#hero">
+        <span class="logo-icon">CBG</span><span class="logo-name"> Cleaning Boys &amp; Girls</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#quote" class="btn btn-nav">Get a Quote</a></li>
+      </ul>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services" onclick="closeMenu()">Services</a>
+    <a href="#why-us" onclick="closeMenu()">Why Us</a>
+    <a href="#reviews" onclick="closeMenu()">Reviews</a>
+    <a href="#quote" class="btn btn-primary" onclick="closeMenu()">Get a Quote</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <span class="badge">Trusted · Reliable · Spotless</span>
+      <h1>A Cleaner Space,<br /><span class="gradient-text">A Better Life.</span></h1>
+      <p class="hero-sub">Professional cleaning for homes, deep cleans, and commercial properties. We come to you — just tell us what you need.</p>
+      <div class="hero-cta">
+        <a href="#quote" class="btn btn-primary btn-lg">Request a Free Quote</a>
+        <a href="#services" class="btn btn-ghost btn-lg">Our Services</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>100%</strong><span>Satisfaction Guarantee</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>Fully</strong><span>Insured &amp; Vetted</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>Same</strong><span>Week Availability</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Do</span>
+        <h2>Our Services</h2>
+        <p>Cleaning is our core — but we go further to help you move, refresh, and settle into your space.</p>
+      </div>
+
+      <div class="services-label">
+        <span>✦ Cleaning Services</span>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-icon">🏠</div>
+          <h3>House Cleaning</h3>
+          <p>Regular residential cleaning to keep your home fresh and tidy. Kitchens, bathrooms, bedrooms, and living areas covered.</p>
+          <ul class="service-list">
+            <li>Weekly &amp; bi-weekly schedules</li>
+            <li>Dusting, vacuuming &amp; mopping</li>
+            <li>Kitchen &amp; bathroom sanitisation</li>
+            <li>Eco-friendly products available</li>
+          </ul>
+          <a href="#quote" class="service-link" onclick="preselect('House Cleaning')">Get a quote →</a>
+        </div>
+
+        <div class="service-card featured">
+          <div class="service-badge">Most Popular</div>
+          <div class="service-icon">✨</div>
+          <h3>Deep Cleaning</h3>
+          <p>A thorough top-to-bottom clean — perfect for move-ins, move-outs, seasonal refreshes, or any home that needs extra care.</p>
+
+          <div class="eot-callout">
+            <div class="eot-callout-icon">🔑</div>
+            <div>
+              <strong>End of Tenancy Specialists</strong>
+              <p>We help tenants pass their checkout inspection and get deposits back. Our end of tenancy deep clean is done to agency standard — re-clean guarantee included.</p>
+            </div>
+          </div>
+
+          <ul class="service-list">
+            <li>Full property clean to agency standard</li>
+            <li>Inside ovens, fridges &amp; all appliances</li>
+            <li>Grout, tile &amp; limescale removal</li>
+            <li>Skirting boards, light fittings &amp; windows</li>
+            <li>Carpets, upholstery &amp; hard floors</li>
+            <li>Deposit protection — re-clean guarantee</li>
+          </ul>
+          <a href="#quote" class="service-link" onclick="preselect('Deep Cleaning / End of Tenancy')">Get a quote →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🏢</div>
+          <h3>Commercial Cleaning</h3>
+          <p>Reliable cleaning for offices, retail spaces, and commercial properties. Keep your workplace professional and hygienic.</p>
+          <ul class="service-list">
+            <li>Office &amp; workspace cleaning</li>
+            <li>Flexible scheduling (incl. out-of-hours)</li>
+            <li>Sanitisation of high-touch surfaces</li>
+            <li>Waste removal &amp; restocking</li>
+          </ul>
+          <a href="#quote" class="service-link" onclick="preselect('Commercial Cleaning')">Get a quote →</a>
+        </div>
+
+      </div>
+
+      <div class="services-label secondary">
+        <span>⊕ Additional Services</span>
+        <p>We can help beyond cleaning — all from the same trusted team.</p>
+      </div>
+      <div class="services-grid secondary-grid">
+
+        <div class="service-card secondary-card">
+          <div class="service-icon">🚐</div>
+          <h3>Van &amp; Transport</h3>
+          <p>Need to move furniture, boxes, or belongings? Our van and driver service makes moving day that much easier.</p>
+          <ul class="service-list">
+            <li>House moves &amp; flat removals</li>
+            <li>Furniture &amp; large item delivery</li>
+            <li>Storage run collections</li>
+            <li>Can pair with a clean on the same day</li>
+          </ul>
+          <a href="#quote" class="service-link" onclick="preselect('Van & Transport')">Get a quote →</a>
+        </div>
+
+        <div class="service-card secondary-card">
+          <div class="service-icon">🎨</div>
+          <h3>Painting &amp; Decorating</h3>
+          <p>Moving into a new home? Our painter can freshen up any room — walls, ceilings, woodwork, and more.</p>
+          <ul class="service-list">
+            <li>Interior painting &amp; feature walls</li>
+            <li>Ceiling &amp; woodwork painting</li>
+            <li>Touch-ups &amp; full room repaints</li>
+            <li>Great combined with a move-in clean</li>
+          </ul>
+          <a href="#quote" class="service-link" onclick="preselect('Painting & Decorating')">Get a quote →</a>
+        </div>
+
+        <div class="service-card secondary-card">
+          <div class="service-icon">🔧</div>
+          <h3>General Labour</h3>
+          <p>Everyday household tasks that pile up — our reliable general labourer gets things done around the home.</p>
+          <ul class="service-list">
+            <li>Furniture assembly &amp; flat-pack</li>
+            <li>Garden tidying &amp; light clearance</li>
+            <li>Small repairs &amp; odd jobs</li>
+            <li>Heavy lifting &amp; disposal runs</li>
+          </ul>
+          <a href="#quote" class="service-link" onclick="preselect('General Labour')">Get a quote →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why-us" id="why-us">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-text">
+          <span class="section-tag">Why CBG</span>
+          <h2>We take the stress out of cleaning.</h2>
+          <p>Our trained, vetted team brings everything needed to make your space shine. No hidden fees, no hassle — just results you can see.</p>
+          <div class="features">
+            <div class="feature">
+              <div class="feature-icon">🔒</div>
+              <div>
+                <h4>Fully Insured &amp; Vetted</h4>
+                <p>All cleaners are background-checked and fully insured for your peace of mind.</p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">⚡</div>
+              <div>
+                <h4>Fast Response</h4>
+                <p>We respond to all quote requests within a few hours and can often book same-week.</p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">🌿</div>
+              <div>
+                <h4>Eco-Friendly Options</h4>
+                <p>We offer green cleaning solutions that are safe for children, pets, and the planet.</p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">💯</div>
+              <div>
+                <h4>Satisfaction Guaranteed</h4>
+                <p>Not happy? We'll come back and make it right — no questions asked.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="why-visual">
+          <div class="visual-card vc1">
+            <div class="vc-icon">✦</div>
+            <strong>5-Star Service</strong>
+            <p>Committed to excellence on every visit</p>
+          </div>
+          <div class="visual-card vc2">
+            <div class="vc-icon">📅</div>
+            <strong>Flexible Scheduling</strong>
+            <p>Morning, afternoon, evenings &amp; weekends</p>
+          </div>
+          <div class="visual-card vc3">
+            <div class="vc-icon">🧴</div>
+            <strong>We Bring Supplies</strong>
+            <p>All equipment &amp; products included</p>
+          </div>
+          <div class="visual-blob"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews-section" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Customer Reviews</span>
+        <h2>What Our Clients Say</h2>
+        <p>Had a great experience with CBG? We'd love to hear from you. You can also find us on Google.</p>
+      </div>
+
+      <!-- Empty state shown until first review is submitted -->
+      <div class="reviews-empty" id="reviewsEmpty">
+        <div class="reviews-empty-icon">💬</div>
+        <h3>Be the first to leave a review</h3>
+        <p>We're just getting started — if you've used our service, help others by sharing your experience below.</p>
+      </div>
+
+      <!-- Review cards rendered here by JS -->
+      <div class="reviews-grid" id="reviewsGrid"></div>
+
+      <!-- Leave a Review form -->
+      <div class="leave-review">
+        <div class="review-form-wrap" id="reviewFormWrap">
+          <form class="review-form" id="reviewForm" novalidate>
+            <h3>Leave a Review</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="rv-name">Your Name *</label>
+                <input type="text" id="rv-name" placeholder="Jane Smith" required />
+              </div>
+              <div class="form-group">
+                <label for="rv-service">Service Used</label>
+                <select id="rv-service">
+                  <option value="">Select a service…</option>
+                  <option>House Cleaning</option>
+                  <option>Deep Cleaning / End of Tenancy</option>
+                  <option>Commercial Cleaning</option>
+                  <option>Van &amp; Transport</option>
+                  <option>Painting &amp; Decorating</option>
+                  <option>General Labour</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Rating *</label>
+              <div class="star-picker" id="starPicker">
+                <span class="star" data-val="1">★</span>
+                <span class="star" data-val="2">★</span>
+                <span class="star" data-val="3">★</span>
+                <span class="star" data-val="4">★</span>
+                <span class="star" data-val="5">★</span>
+              </div>
+              <input type="hidden" id="rv-rating" value="" />
+            </div>
+
+            <div class="form-group">
+              <label for="rv-text">Your Review *</label>
+              <textarea id="rv-text" rows="4" placeholder="Tell us about your experience…" required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label>Add a Photo (optional)</label>
+              <div class="photo-upload-zone" id="photoUploadZone">
+                <input type="file" id="rv-photo" accept="image/*" multiple />
+                <div class="upload-prompt" id="uploadPrompt">
+                  <span class="upload-icon">📷</span>
+                  <span>Click to upload or drag &amp; drop</span>
+                  <span class="upload-hint">JPG, PNG — max 5MB each</span>
+                </div>
+                <div class="photo-previews" id="photoPreviews"></div>
+              </div>
+            </div>
+
+            <div class="review-form-actions">
+              <button type="submit" class="btn btn-primary">Post Review</button>
+            </div>
+            <p class="form-note">Reviews are posted publicly on this page.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE FORM -->
+  <section class="quote-section" id="quote">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag">Get Started</span>
+        <h2>Request Your Free Quote</h2>
+        <p>Fill in the form below and we'll get back to you with a tailored quote — usually within a few hours.</p>
+      </div>
+      <div class="form-wrapper">
+        <form class="quote-form" id="quoteForm" novalidate>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="07919 852307" />
+            </div>
+            <div class="form-group">
+              <label for="postcode">Postcode *</label>
+              <input type="text" id="postcode" name="postcode" placeholder="SW1A 1AA" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Service Required *</label>
+            <div class="service-options" id="serviceOptions">
+              <label class="option-card" data-val="House Cleaning">
+                <input type="radio" name="service" value="House Cleaning" required />
+                <span class="option-icon">🏠</span>
+                <span class="option-label">House Cleaning</span>
+              </label>
+              <label class="option-card" data-val="Deep Cleaning / End of Tenancy">
+                <input type="radio" name="service" value="Deep Cleaning / End of Tenancy" />
+                <span class="option-icon">✨</span>
+                <span class="option-label">Deep / End of Tenancy</span>
+              </label>
+              <label class="option-card" data-val="Commercial Cleaning">
+                <input type="radio" name="service" value="Commercial Cleaning" />
+                <span class="option-icon">🏢</span>
+                <span class="option-label">Commercial</span>
+              </label>
+              <label class="option-card" data-val="Van & Transport">
+                <input type="radio" name="service" value="Van & Transport" />
+                <span class="option-icon">🚐</span>
+                <span class="option-label">Van &amp; Transport</span>
+              </label>
+              <label class="option-card" data-val="Painting & Decorating">
+                <input type="radio" name="service" value="Painting & Decorating" />
+                <span class="option-icon">🎨</span>
+                <span class="option-label">Painting</span>
+              </label>
+              <label class="option-card" data-val="General Labour">
+                <input type="radio" name="service" value="General Labour" />
+                <span class="option-icon">🔧</span>
+                <span class="option-label">General Labour</span>
+              </label>
+              <label class="option-card" data-val="Multiple Services">
+                <input type="radio" name="service" value="Multiple Services" />
+                <span class="option-icon">📋</span>
+                <span class="option-label">Multiple Services</span>
+              </label>
+              <label class="option-card" data-val="Not Sure">
+                <input type="radio" name="service" value="Not Sure" />
+                <span class="option-icon">🤔</span>
+                <span class="option-label">Not Sure Yet</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="property">Property Type</label>
+              <select id="property" name="property">
+                <option value="">Select type…</option>
+                <option>Studio / Flat</option>
+                <option>House (2–3 bed)</option>
+                <option>Large House (4+ bed)</option>
+                <option>Office / Commercial</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="date">Preferred Date</label>
+              <input type="date" id="date" name="date" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Additional Details</label>
+            <textarea id="message" name="message" rows="4" placeholder="Any special requirements, access notes, or extra info that will help us quote accurately…"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-full">
+            <span class="btn-text">Send My Request</span>
+            <span class="btn-icon">→</span>
+          </button>
+
+          <p class="form-note">We respect your privacy. Your details are never shared with third parties.</p>
+        </form>
+
+        <div class="form-success" id="formSuccess">
+          <div class="success-icon">✓</div>
+          <h3>Request Sent!</h3>
+          <p>Thanks for reaching out. We'll review your details and send you a personalised quote shortly — usually within a few hours.</p>
+          <a href="#services" class="btn btn-ghost">Back to Services</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="#hero"><span class="logo-icon">CBG</span><span class="logo-name"> Cleaning Boys &amp; Girls</span></a>
+        <p>Professional cleaning services for homes and businesses. Trusted, vetted, and fully insured.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Cleaning</h4>
+        <a href="#services">House Cleaning</a>
+        <a href="#services">Deep / End of Tenancy</a>
+        <a href="#services">Commercial Cleaning</a>
+      </div>
+      <div class="footer-links">
+        <h4>Additional</h4>
+        <a href="#services">Van &amp; Transport</a>
+        <a href="#services">Painting &amp; Decorating</a>
+        <a href="#services">General Labour</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <a href="mailto:hello@cbgclean.co.uk">hello@cbgclean.co.uk</a>
+        <a href="tel:07919852307">07919 852307</a>
+        <a href="#reviews">Leave a Review</a>
+        <a href="#quote">Get a Free Quote</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Cleaning Boys &amp; Girls (CBG). All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
